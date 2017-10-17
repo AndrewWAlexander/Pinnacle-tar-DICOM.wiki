@@ -1,4 +1,5 @@
 ### Capabilities
+* Can rewrite Pinnacle tar files into DICOM files for RT images, RT structures, RT dose and RT plan files
 
 
 ### Limitations
