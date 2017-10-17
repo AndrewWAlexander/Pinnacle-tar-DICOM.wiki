@@ -19,6 +19,7 @@ Users should post bug reports and issues on the [issues tab](https://github.com/
             1. PDDxMV: This variable defines the output in cGy/MU for x MV energy. This absolute conversion is needed if to determine the MUs per beam.   
 
 1. Runscript
-Execute ./createDICOM(Patient_folder_name), where Patient_folder_name is the folder within the Mount_0 directory that you want to convert to DICOM files. 
+
+   1. Execute ./createDICOM(Patient_folder_name), where Patient_folder_name is the folder within the Mount_0 directory that you want to convert to DICOM files. 
 
 
