@@ -16,7 +16,7 @@ Users should post bug reports and issues on the [issues tab](https://github.com/
 
             1. Inputf: This path points to the location of the tar file Mount_0 directory  
             1. outputfolder: This path points to the location of where the user wants to store the DICOM files on their platform
-            1. PDDxMV: This variable defines the output in cGy/MU for x MV energy. This absolute conversion is needed if to determine the MUs per beam.   
+            1. PDDxMV: This variable defines the output in cGy/MU for x MV energy. This absolute conversion is needed to determine the MUs per beam.   
 
 1. Runscript
 
