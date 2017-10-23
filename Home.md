@@ -6,5 +6,5 @@ Users should post bug reports and issues on the [issues tab](https://github.com/
 
 ### Guide 
 
-Read me install guide [here](https://github.com/AndrewWAlexander/Pinnacle-tar-DICOM/wiki/Running-the-code). Documentation of features and limitations [here](https://github.com/AndrewWAlexander/Pinnacle-tar-DICOM/wiki/Overview)
+Read me install guide [here](https://github.com/AndrewWAlexander/Pinnacle-tar-DICOM/wiki/Running-the-code). Documentation of features and limitations [here](https://github.com/AndrewWAlexander/Pinnacle-tar-DICOM/wiki/Overview-of-the-code)
 
