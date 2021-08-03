@@ -1,8 +1,8 @@
 ### Guide 
 1. Python is required to run this script
      1. There are many guides online for python beginers
-     1. The script was written with Python 3.6.0 
-     1. A number of python libraries are required to run the code such as (dicom, & numpy)
+     1. The script was originally written with Python 3.6.0 and updated to Python 3.9.6 in 2021. 
+     1. A number of python libraries are required to run the code such as (pydicom, & numpy)
 1. Unzip a pinnacle tar file
 1. Configure the script
       1. Global Variable update
